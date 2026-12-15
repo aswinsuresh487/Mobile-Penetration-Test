@@ -204,9 +204,9 @@ This portfolio demonstrates expertise in:
 
 For inquiries regarding security assessments or penetration testing:
 
-- **GitHub:** [Your GitHub Profile]
-- **Email:** [Your Email]
-- **LinkedIn:** [Your LinkedIn]
+- **GitHub:** https://github.com/aswinsuresh487
+- **Email:** aswinsuresh487@gmail.com
+- **LinkedIn:** https://linkedin.com/in/aswin-suresh487
 
 ---
 
